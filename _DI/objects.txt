@@ -1,0 +1,6 @@
+The Dog sounds Bark
+The Cat sounds Meow
+The Wolf sounds Howl
+The Circle has Round
+The Square has 4 sides
+The Triangle has 3 sides
